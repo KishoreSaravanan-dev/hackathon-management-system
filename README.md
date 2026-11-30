@@ -1,16 +1,23 @@
 # Hackathon Management System
 
-This repository contains the Hackathon Management System project.
+A full-stack hackathon operations platform for participant accounts, team formation, project submissions, judging, payments, live leaderboards, and administration.
 
-## Getting Started
+## Architecture
 
-Review the project files and configuration in this repository, install the required dependencies for the included stack, and follow the available scripts or documentation to run it locally.
+- `Innovates/Front-end` — browser UI for login, submissions, payments, leaderboards, success screens, and administrator flows.
+- `Innovates/Backend` — Node.js API with route modules for authentication, teams, projects, judging, leaderboards, uploads, payments, and admin operations.
+- `Innovates/Backend/src/services` — Socket and leaderboard services for live event updates.
 
-## Repository Notes
+## Run the backend
 
-- Dependency and build-output directories are intentionally excluded from version control.
-- Keep credentials in local environment files; never commit secrets.
+```bash
+cd Innovates/Backend
+npm install
+npm start
+```
 
-## License
+Configure database, Razorpay, Cloudinary, and authentication credentials with local environment variables before running. Never commit those values.
 
-No license has been specified for this project.
+## Front end
+
+The front end is plain HTML, CSS, and JavaScript. Open the desired page from `Innovates/Front-end` through a static server during development.
